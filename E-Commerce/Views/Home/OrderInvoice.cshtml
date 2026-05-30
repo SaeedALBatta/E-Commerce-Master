@@ -1,0 +1,230 @@
+@{
+    ViewData["Title"] = "Order Details";
+    Layout = "_LegacyElevenLayout";
+}
+
+<div class="page-section">
+    <div class="container-xl px-4">
+
+        <!-- Header -->
+        <header class="d-flex flex-column flex-md-row align-items-start align-items-md-end justify-content-between gap-4 mb-5">
+            <div>
+                <!-- Breadcrumb -->
+                <nav class="d-flex align-items-center gap-2 text-muted mb-3" style="font-size:13px;font-weight:700;">
+                    <a href="#" class="text-muted text-decoration-none hover-gold">Account</a>
+                    <span class="material-symbols-outlined" style="font-size:14px;">chevron_right</span>
+                    <a asp-controller="Home" asp-action="MyOrders" class="text-muted text-decoration-none hover-gold">Order History</a>
+                    <span class="material-symbols-outlined" style="font-size:14px;">chevron_right</span>
+                    <span class="text-warning">Order #L11-98422</span>
+                </nav>
+                <h1 class="font-headline text-white mb-1" style="font-size:48px;letter-spacing:-.02em;text-transform:uppercase;">
+                    Purchase Summary
+                </h1>
+                <p class="text-muted mb-0" style="font-size:16px;">Placed on July 14, 2024 • Delivered via Global Express</p>
+            </div>
+            <button id="btn-download-invoice"
+                    class="btn rounded-0 py-3 px-4 d-flex align-items-center gap-2 font-label-bold text-xs uppercase text-nowrap"
+                    style="background:var(--primary-gold-dark);color:#3c2f00;border:none;">
+                <span class="material-symbols-outlined" style="font-size:18px;">download</span>
+                Download PDF Invoice
+            </button>
+        </header>
+
+        <div class="row g-4">
+
+            <!-- ===================== LEFT: Items & Logistics ===================== -->
+            <div class="col-12 col-lg-8">
+
+                <!-- Order Items Card -->
+                <div class="glass-card p-4 p-md-5 mb-4 position-relative overflow-hidden">
+                    <div class="invoice-spotlight"></div>
+                    <h3 class="text-warning font-headline mb-5 position-relative" style="font-size:20px;z-index:1;">Secured Assets</h3>
+
+                    <div class="position-relative" style="z-index:1;">
+
+                        <!-- Item 1 -->
+                        <div class="d-flex flex-column flex-sm-row gap-4 align-items-start align-items-sm-center pb-5 mb-5 border-bottom border-white/5">
+                            <div class="invoice-item-thumb flex-shrink-0 position-relative">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuATOHjy9luUepDd9ICRULUYJOWhybrnMUmSPF2dSv43u0ZMNn5J-fw28HbnzGHMSZkXKBepetJjbwE4qg7QljW65Ku3Z7kEZcZQwafIUalDNNpepSj6FN32E2PZKH5QbgShtorrJmTqMBCeaAxA4EMBVZ8To39ROVCwBw-1iVjGYjsqaLML5Uo3T6U-aVjnWZTUb7KSHt51-gqVmn84UBk_dI6Io0qqMn-qabUw2dBYvNW0JV-8JXRKQjZci3VJvJJToGIubtyMKpk"
+                                     class="w-100 h-100 object-cover" alt="1970 Brazil World Cup Jersey"
+                                     style="filter:grayscale(.2);transition:filter .3s;" />
+                                <div class="position-absolute top-0 end-0 p-1">
+                                    <span class="invoice-artifact-badge invoice-artifact-badge--legendary">Legendary</span>
+                                </div>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h4 class="font-headline text-white mb-1" style="font-size:20px;">1970 Brazil World Cup Jersey</h4>
+                                <p class="text-muted mb-3">Edition: Founders Gold • Size: Mens Medium</p>
+                                <div class="d-flex gap-5">
+                                    <div>
+                                        <p class="text-muted mb-1" style="font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Quantity</p>
+                                        <p class="font-headline text-white mb-0" style="font-size:22px;">01</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-muted mb-1" style="font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Asset ID</p>
+                                        <p class="font-headline text-white mb-0" style="font-size:22px;">#L11-BRZ-70-042</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-sm-end">
+                                <p class="text-muted mb-1" style="font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Unit Price</p>
+                                <p class="text-warning font-headline mb-0" style="font-size:22px;">$1,250.00</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="d-flex flex-column flex-sm-row gap-4 align-items-start align-items-sm-center">
+                            <div class="invoice-item-thumb flex-shrink-0 position-relative">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjLtoXJlzYxg_rMYENK6DQJz5t2YQs75iRDM6FC8-mSf-elNge0rx310EP8iLI2nNRmi5cUJQmByC58qi6xHdNskz8hRmV_iwm75Ejy4w5yViZlNKaS_keD2YaswnQBOkbodPaX-T6M00lcEPUT9xIVBNh-RVdudLnNp_n34SRit_MqKpnSxKRsPr7REtbpOzoLEIx6aTK3it8vAfpX-OUg5li82er-Epr1OR9a5KDsO1SJyYL2hLatqIbb6whFBPCFvVNdFznjyo"
+                                     class="w-100 h-100 object-cover" alt="Qatar 2022 Final Ball"
+                                     style="filter:grayscale(.2);transition:filter .3s;" />
+                                <div class="position-absolute top-0 end-0 p-1">
+                                    <span class="invoice-artifact-badge invoice-artifact-badge--rare">Rare</span>
+                                </div>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h4 class="font-headline text-white mb-1" style="font-size:20px;">Commemorative Qatar 2022 Final Ball</h4>
+                                <p class="text-muted mb-3">Authenticity Certified • Museum Grade Case</p>
+                                <div class="d-flex gap-5">
+                                    <div>
+                                        <p class="text-muted mb-1" style="font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Quantity</p>
+                                        <p class="font-headline text-white mb-0" style="font-size:22px;">02</p>
+                                    </div>
+                                    <div>
+                                        <p class="text-muted mb-1" style="font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Asset ID</p>
+                                        <p class="font-headline text-white mb-0" style="font-size:22px;">#L11-BAL-22-901</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-sm-end">
+                                <p class="text-muted mb-1" style="font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Unit Price</p>
+                                <p class="text-warning font-headline mb-0" style="font-size:22px;">$450.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Logistics Grid -->
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <div class="glass-card p-4 h-100">
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                                <span class="material-symbols-outlined text-warning">local_shipping</span>
+                                <h4 class="text-warning font-label-bold text-xs uppercase letter-space-wide mb-0">Shipping Destination</h4>
+                            </div>
+                            <p class="text-white mb-1" style="font-size:16px;">Jonathan Sterling</p>
+                            <p class="text-muted mb-0">742 Knightsbridge Gate</p>
+                            <p class="text-muted mb-0">London, SW1X 7LY</p>
+                            <p class="text-muted mb-0">United Kingdom</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="glass-card p-4 h-100">
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                                <span class="material-symbols-outlined text-warning">credit_card</span>
+                                <h4 class="text-warning font-label-bold text-xs uppercase letter-space-wide mb-0">Payment Method</h4>
+                            </div>
+                            <p class="text-white mb-1" style="font-size:16px;">Mastercard Gold •••• 9802</p>
+                            <p class="text-muted mb-3">Billing: Same as shipping</p>
+                            <div class="d-inline-flex align-items-center gap-2 px-2 py-1"
+                                 style="background:rgba(74,225,131,.1);border:1px solid rgba(74,225,131,.2);">
+                                <span class="rounded-circle" style="width:8px;height:8px;background:#4ae183;display:inline-block;"></span>
+                                <span class="text-success" style="font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Transaction Verified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===================== RIGHT: Summary & Timeline ===================== -->
+            <div class="col-12 col-lg-4">
+
+                <!-- Financial Summary -->
+                <div class="glass-card p-4 p-md-5 mb-4 position-relative overflow-hidden" style="border:1px solid transparent;background:linear-gradient(var(--bg-card),var(--bg-card)) padding-box,linear-gradient(to right,#D4AF37,transparent) border-box;">
+                    <div class="invoice-spotlight invoice-spotlight--right"></div>
+                    <h3 class="font-headline text-white mb-5 position-relative" style="font-size:20px;z-index:1;">Financial Record</h3>
+                    <div class="d-flex flex-column gap-3 mb-4 position-relative" style="z-index:1;">
+                        <div class="d-flex justify-content-between text-muted">
+                            <span>Subtotal</span>
+                            <span class="font-headline" style="font-size:20px;">$2,150.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between text-muted">
+                            <span>Global Logistics</span>
+                            <span class="font-headline" style="font-size:20px;">$45.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between text-muted">
+                            <span>Duties &amp; Taxes (VAT)</span>
+                            <span class="font-headline" style="font-size:20px;">$182.75</span>
+                        </div>
+                    </div>
+                    <div class="pt-4 border-top border-white/10 d-flex justify-content-between align-items-end position-relative" style="z-index:1;">
+                        <div>
+                            <p class="text-muted mb-1" style="font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">Total Investment</p>
+                            <p class="text-warning font-headline mb-0" style="font-size:40px;line-height:1;">$2,377.75</p>
+                        </div>
+                        <span class="material-symbols-outlined text-warning mb-1" style="font-size:36px;">verified_user</span>
+                    </div>
+                </div>
+
+                <!-- Fulfillment Timeline -->
+                <div class="glass-card p-4 p-md-5 mb-4">
+                    <h3 class="font-headline text-white mb-4" style="font-size:20px;">Fulfillment Timeline</h3>
+                    <div class="invoice-timeline">
+
+                        <div class="invoice-timeline-item invoice-timeline-item--done">
+                            <div class="invoice-timeline-dot invoice-timeline-dot--done">
+                                <span class="material-symbols-outlined" style="font-size:14px;color:#000;font-weight:700;">check</span>
+                            </div>
+                            <div>
+                                <p class="text-white fw-bold mb-0" style="font-size:13px;">Order Confirmed</p>
+                                <p class="text-muted mb-0" style="font-size:12px;">July 14, 09:12 AM</p>
+                            </div>
+                        </div>
+
+                        <div class="invoice-timeline-item invoice-timeline-item--done">
+                            <div class="invoice-timeline-dot invoice-timeline-dot--done">
+                                <span class="material-symbols-outlined" style="font-size:14px;color:#000;font-weight:700;">check</span>
+                            </div>
+                            <div>
+                                <p class="text-white fw-bold mb-0" style="font-size:13px;">Vault Authentication</p>
+                                <p class="text-muted mb-0" style="font-size:12px;">July 14, 02:45 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="invoice-timeline-item invoice-timeline-item--done">
+                            <div class="invoice-timeline-dot invoice-timeline-dot--done">
+                                <span class="material-symbols-outlined" style="font-size:14px;color:#000;font-weight:700;">check</span>
+                            </div>
+                            <div>
+                                <p class="text-white fw-bold mb-0" style="font-size:13px;">Departed Origin</p>
+                                <p class="text-muted mb-0" style="font-size:12px;">July 15, 11:20 AM</p>
+                            </div>
+                        </div>
+
+                        <div class="invoice-timeline-item">
+                            <div class="invoice-timeline-dot invoice-timeline-dot--active">
+                                <div class="invoice-timeline-dot-pulse"></div>
+                            </div>
+                            <div>
+                                <p class="text-warning fw-bold mb-0" style="font-size:13px;">Out for Delivery</p>
+                                <p class="text-muted mb-0" style="font-size:12px;">Arriving today by 8 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Assistance CTA -->
+                <div class="glass-card p-4 d-flex align-items-center gap-3 invoice-assistance-card" style="cursor:pointer;">
+                    <div class="d-flex align-items-center justify-content-center flex-shrink-0"
+                         style="width:48px;height:48px;background:rgba(242,202,80,.1);color:var(--primary-gold);">
+                        <span class="material-symbols-outlined">help_center</span>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-label-bold mb-0" style="font-size:14px;letter-spacing:.05em;">Need Assistance?</h4>
+                        <p class="text-muted mb-0" style="font-size:12px;">Contact your dedicated curator</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

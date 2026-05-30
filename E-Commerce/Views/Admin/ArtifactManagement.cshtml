@@ -1,0 +1,84 @@
+@{
+    ViewData["Title"] = "Catalog Builder";
+    Layout = "_LegacyElevenLayout";
+}
+
+<section class="py-5" style="margin-top: 40px;">
+    <div class="container-xl px-4">
+        <!-- Admin Header -->
+        <div class="mb-5 text-center text-md-start">
+            <span class="section-eyebrow">Authority Portal</span>
+            <h1 class="section-title text-white">CATALOG BUILDER</h1>
+            <p class="text-muted">Register and inject new museum-grade physical artifacts or limited-edition digital collections into the database.</p>
+        </div>
+
+        <!-- Admin Sub-Navigation -->
+        <div class="glass-card p-3 mb-5">
+            <div class="d-flex flex-wrap gap-2">
+                <a asp-controller="Admin" asp-action="Dashboard" class="btn btn-outline-warning text-white rounded-0 px-4">Vault Overview</a>
+                <a asp-controller="Admin" asp-action="UserManagement" class="btn btn-outline-warning text-white rounded-0 px-4">User Directory</a>
+                <a asp-controller="Admin" asp-action="MarketplaceModeration" class="btn btn-outline-warning text-white rounded-0 px-4">Moderation Queue</a>
+                <a asp-controller="Admin" asp-action="ArtifactManagement" class="btn btn-warning text-black fw-bold rounded-0 px-4 active gold-glow">Catalog Builder</a>
+            </div>
+        </div>
+
+        <!-- Artifact Registration Form -->
+        <div class="row g-4 justify-content-center">
+            <div class="col-12 col-lg-8">
+                <div class="glass-card p-4">
+                    <h3 class="font-headline text-white mb-4"><span class="material-symbols-outlined align-middle me-2">museum</span>INJECT NEW ARTIFACT</h3>
+                    
+                    <form id="artifact-builder-form" action="#" method="POST">
+                        <div class="row g-3">
+                            <!-- Name -->
+                            <div class="col-12">
+                                <label class="form-label text-muted text-xs uppercase fw-bold">Artifact Name / Title</label>
+                                <input type="text" class="form-control bg-black border-secondary text-white rounded-0 py-2" placeholder="e.g. 1958 Brazil Gold Trophy Relic" required />
+                            </div>
+
+                            <!-- Description -->
+                            <div class="col-12">
+                                <label class="form-label text-muted text-xs uppercase fw-bold">Preservation Narrative / Description</label>
+                                <textarea class="form-control bg-black border-secondary text-white rounded-0 py-2" rows="4" placeholder="Detail the history, player authenticity, and preservation details..."></textarea>
+                            </div>
+
+                            <!-- Image URL -->
+                            <div class="col-12">
+                                <label class="form-label text-muted text-xs uppercase fw-bold">Museum High-Res Image Link</label>
+                                <input type="url" class="form-control bg-black border-secondary text-white rounded-0 py-2" placeholder="https://lh3.googleusercontent.com/..." />
+                            </div>
+
+                            <!-- Price -->
+                            <div class="col-12 col-md-4">
+                                <label class="form-label text-muted text-xs uppercase fw-bold">Relic Price (USD)</label>
+                                <input type="number" class="form-control bg-black border-secondary text-white rounded-0 py-2" placeholder="450.00" required />
+                            </div>
+
+                            <!-- Rarity Ranks -->
+                            <div class="col-12 col-md-4">
+                                <label class="form-label text-muted text-xs uppercase fw-bold">Relic Rarity Tier</label>
+                                <select class="form-select bg-black border-secondary text-white rounded-0 py-2">
+                                    <option>Legendary</option>
+                                    <option>Rare</option>
+                                    <option>Common</option>
+                                </select>
+                            </div>
+
+                            <!-- Device Category -->
+                            <div class="col-12 col-md-4">
+                                <label class="form-label text-muted text-xs uppercase fw-bold">Catalog Segment</label>
+                                <select class="form-select bg-black border-secondary text-white rounded-0 py-2">
+                                    <option>Jerseys</option>
+                                    <option>Match Balls</option>
+                                    <option>Tickets & Posters</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-warning rounded-0 w-100 py-3 fw-bold text-black gold-glow uppercase mt-4">INJECT INTO VAULT DATABASE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

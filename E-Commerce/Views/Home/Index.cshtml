@@ -1,8 +1,344 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+@{
+    ViewData["Title"] = "Home";
+    ViewData["MetaDescription"] = "The definitive destination for World Cup heritage and rare football collectibles. Experience sporting history through our curated digital artifacts.";
+    Layout = "_LegacyElevenLayout";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
-</div>
+<!-- =====================================================================
+     SECTION 1 — CINEMATIC HERO
+     ===================================================================== -->
+<section class="hero-section" id="hero">
+
+    <!-- Background stadium image -->
+    <div class="hero-bg">
+        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAifyqtRn2MTKXyf7BX8FNVYKg45Ew23BUHLF2n0NNER6USx4J3U5poxQzD6XAhXVlLfjuBniI1turlp2vYCBw3Lh3GEkvynMj0Y6dp8bZeMCoFzUm3h4YcSSAg67sx9BbuwHDAq326R6XwlDQhNHeFZB2PcUU5Ei8NuOaP_WPO6PX7OqibvRfkcs5R_Vp2kFu0QJVoPYkBezp_yt-93k_AVknfaLQGEX2mS1OMCfc8ErUbpbq24wDhT65uz1D24hO05yeYvTu69fg"
+             alt="A cinematic high-contrast stadium at sunset with dramatic floodlights — Legacy Eleven backdrop"
+             loading="eager" />
+        <div class="hero-bg-overlay"></div>
+    </div>
+
+    <!-- Hero content -->
+    <div class="hero-content">
+        <div style="max-width:720px;">
+
+            <h1 class="hero-title animate-fade-in">
+                IMMORTALIZING THE <br />
+                <span>BEAUTIFUL GAME</span>
+            </h1>
+
+            <p class="hero-subtitle mt-4 animate-fade-in-delay">
+                The definitive destination for World Cup heritage and rare collectibles.
+                Experience sporting history through our curated digital artifacts.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-4 mt-5 animate-fade-in-delay-2">
+
+                <!-- CTA button -->
+                <a href="#new-arrivals" class="hero-cta-btn" id="hero-shop-btn">
+                    SHOP THE COLLECTION
+                </a>
+
+                <!-- Countdown clock widget -->
+                <div class="countdown-widget glass-card" id="hero-countdown">
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdown-days">--</span>
+                        <span class="countdown-label">Days</span>
+                    </div>
+                    <div class="countdown-divider"></div>
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdown-hours">--</span>
+                        <span class="countdown-label">Hrs</span>
+                    </div>
+                    <div class="countdown-divider"></div>
+                    <div class="countdown-unit">
+                        <span class="countdown-number" id="countdown-mins">--</span>
+                        <span class="countdown-label">Min</span>
+                    </div>
+                    <span class="countdown-tag">NEXT WORLD CUP</span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- =====================================================================
+     SECTION 2 — TRENDING TEAMS (Horizontal Scroll)
+     ===================================================================== -->
+<section class="py-5" id="trending-teams" style="overflow:hidden;">
+    <div class="container-xl px-4 mb-4 d-flex justify-content-between align-items-end">
+        <h2 class="font-headline section-header-line text-white-custom m-0"
+            style="font-size:32px; font-weight:500; text-transform:uppercase; letter-spacing:-0.02em;">
+            Trending Teams
+        </h2>
+        <a href="#" class="view-all-btn" id="view-all-teams-btn">
+            VIEW ALL TEAMS
+            <span class="material-symbols-outlined" style="font-size:18px;">arrow_forward</span>
+        </a>
+    </div>
+
+    <div class="teams-scroll-wrapper" id="teams-scroll">
+
+        <!-- Brazil -->
+        <div class="team-item">
+            <div class="team-badge glass-card spotlight-bg">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3BcWvxEGk08KX9H5zpBQ9PpEFLNdll5bA3-vQ4GPzQvhM2hePxBJa79QopuY4hm-fROgQFMOQBSGdEcLt14ipnfAzmFlSawGlenRB8HXTmsh41ImJ6S1a1hooK-xNww9oe5UH8S6_WslDkOjmT9C_HobPzemL5xx6by_Qao08jzonj0RYS1F_yPCpWpMKOpBwOHFAvB7vjfWEr-205fxyeR9HtKzTTte3gWf9Yqg4nfZJX6JwmJK4cNHkaYGvxtFTFmsZ6YfS2tY"
+                     alt="Brazil national football team crest" />
+            </div>
+            <span class="team-name">Brazil</span>
+        </div>
+
+        <!-- Argentina -->
+        <div class="team-item">
+            <div class="team-badge glass-card spotlight-bg">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuATixqkkSY_bveMQm5y-j81-y4KKlwaLeNaYKpRraicu_ls_5Ye7SZ8EOy20WPiskV-CVL0wyA2ge1UdY3gjqFDDVeovkNUaJ9hqpwOLxcCKbBZttAuTM3BfuBSXIdeE84iOl3UmHJCs0gnCaaDdtXPApO972hKH3n6YKRKjUCx3AnitRfPU2NPs8itc3I1e0gH7AJ96HeGI1AnwRb9NuUnXi9aDlwi323avIB5hIpdf6xrF6I9sOYtgME_gnpVZF1bSqRTxuXEpO4"
+                     alt="Argentina national football team crest" />
+            </div>
+            <span class="team-name">Argentina</span>
+        </div>
+
+        <!-- France -->
+        <div class="team-item">
+            <div class="team-badge glass-card spotlight-bg">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbeuh4q3TekN4LUDNMDvCOwZk5z3Rd9u6gXgM8Ewf_-dHvTYCZi7ocmaNk5Fe6h3QaMf7q_FNoxw08O0sAdE-8f56F6jdbsAl4c6RxSc7L3izyGrB9Iuz4GjKcB8e6sE5Xn1Bt99so_ycjt6L4ECeVPjwAaCofibEQOhnmxqUKPaXDC2CfYtn3aer7O5xzHm27ICe03SACnN7yxffwIMbkrB-o8WPxytzHBanrwd6dBq_ucLokME8Xc-aDDwjkNoE1PNlTGkrHMac"
+                     alt="France national football team crest" />
+            </div>
+            <span class="team-name">France</span>
+        </div>
+
+        <!-- England -->
+        <div class="team-item">
+            <div class="team-badge glass-card spotlight-bg">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBs4KoBvZDkNSuYQR56Kl9_ce1Dtocc_1QlK8rG2TCG1pb-G-hVscjYW4_LN5_NOrNfekh59SlaA-_dxsD9KhpSkXHaUQwId9rJtKS2zfC_6YK_26cYERPjQZgrhtKrlcikwH7PR7XIvFy7WRN6RKl1i2--W_fZBfMKukOTknMuzXpxniwCnRmeQgH12jK8-anYsEFtoutI9te8bge65YvAA-fFivmASl_pDBNTaOzuswA5Jt-46Ow3E8K6gTcwHc5e8WcamJGiXx8"
+                     alt="England national football team crest" />
+            </div>
+            <span class="team-name">England</span>
+        </div>
+
+        <!-- Germany -->
+        <div class="team-item">
+            <div class="team-badge glass-card spotlight-bg">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGOLO6iGmRuDnOtLsqUAyuBVjVKS2NAV7djCVV7bY_Uqt90WH9SlhyoymXoi4BVSqAFCR9PC2CL3qwaukW-gL3AS1CtdDS8QY4PUEeuBjzjkCxG4F9nAmaRYVyMR9ohEcERS_2_dW6DHZhEx8zlOSlpTTe_ezKAs_PcMDinj3l4p009CiaByY_jCVjp7enqsdoozTAYe-BjqajcmxaOrd1zIgqBnmeGSpzx4DUrlFvLZtIkzKqsiqUdfeITxoRNkg01ZmehtTJLQk"
+                     alt="Germany national football team crest" />
+            </div>
+            <span class="team-name">Germany</span>
+        </div>
+
+        <!-- Italy -->
+        <div class="team-item">
+            <div class="team-badge glass-card spotlight-bg">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNrcZdYHIipwiJZQhk4E4ps1CVXDV87OAI_SZ82T2DLKkgSSRZxJk5YRDebPqI8UaiA8Rthy5-OPIKVswDjKGffS75tVBgDax8udMwrYvGVuBkp6P600xIzU_QSVk9nRVOZzkOQEihlUZWY40re4bZIsScGdId8YEgyFHJbdAqXRNZhpi_Bnjr93jhJNH5KPIXfOUHIVL8sqM1GaQlTzFArrVPNdF7bmtToxASN8eeUinEwqemGRDl5F95C3jLVOiRL71zwYk7SLQ"
+                     alt="Italy national football team crest" />
+            </div>
+            <span class="team-name">Italy</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- =====================================================================
+     SECTION 3 — NEW ARRIVALS (Featured Products)
+     ===================================================================== -->
+<section class="section-bg-dark py-5" id="new-arrivals" style="padding-top:96px!important; padding-bottom:96px!important;">
+    <div class="container-xl px-4 mb-5">
+        <span class="section-eyebrow">Exclusive Artifacts</span>
+        <h2 class="section-title">New Arrivals</h2>
+    </div>
+
+    <div class="container-xl px-4">
+        <div class="row g-4">
+
+            <!-- Product 1 — Pelé 1970 Brazil Jersey -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="product-card glass-card" id="product-pele-jersey">
+                    <div class="product-badge-wrap">
+                        <span class="legendary-badge">LEGENDARY</span>
+                    </div>
+                    <div class="product-img-wrap spotlight-bg">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCesjMZlTwu8Y4Com3P8LAU-3QiASmJC6OX09Kya1kzORJuenLo9kY3G6NaReqK_G3r6dj7xlBKEeuk5Ijy4g3E-HCX_nmqxtg4bSW7idKgUAzRoht8gOg22yzTesiHg6-AOD_pTr_-TfCdJpM5btGhDyN3nAzaUiaElPgu6lotjwPyCxJEDh0CqpCUJr02ZO_63FWx0Ftib2nfQwzPnOMEiVPG-UutmWVmbYeewJEYxdN1m5W3q5fPzZ12mLGYEe9NzTXzHoYf9BI"
+                             alt="1970 Brazil World Cup jersey worn by Pelé" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">1970 Brazil 'Signature' Edition</h3>
+                        <p class="product-desc">Official Reproduction &bull; Size L</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">$499.00</span>
+                            <button class="add-to-cart-btn" id="add-pele-jersey" aria-label="Add 1970 Brazil jersey to cart">
+                                <span class="material-symbols-outlined" style="font-size:20px;">add</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 — 1930 T-Model Ball -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="product-card glass-card" id="product-1930-ball">
+                    <div class="product-badge-wrap">
+                        <span class="rare-badge">Rare</span>
+                    </div>
+                    <div class="product-img-wrap spotlight-bg">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-AyYsCQAe6ioAniuzKWZh27M5CHM-qjBDjU9qv_HWqsmgCzpBo5BmahOL_5BerP0SndUWja93tubLPFoFRa-42y5Sf9VLre_JuSj8JJl1k62Y1q28ACZfMqRskuXZyCQhGgyDze4IvEyNFULCZw_rsxu_YAwve-T8q0K7f1F0ApKIgumgbciP9BioGUpUkQUI24LJQa8Zf7QjfECBVdFKQWddxCTWovz_w6SvfpBxYX9DWr_FlVsQSTCDUJTezVBLyJy-3GzrA8E"
+                             alt="1930 T-Model World Cup official ball replica" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">1930 T-Model Official Replica</h3>
+                        <p class="product-desc">Hand-Stitched Leather &bull; Exhibition Grade</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">$180.00</span>
+                            <button class="add-to-cart-btn" id="add-1930-ball" aria-label="Add 1930 T-Model ball to cart">
+                                <span class="material-symbols-outlined" style="font-size:20px;">add</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 — 1986 Argentina Azul Jersey -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="product-card glass-card" id="product-maradona-jersey">
+                    <div class="product-badge-wrap">
+                        <span class="legendary-badge">LEGENDARY</span>
+                    </div>
+                    <div class="product-img-wrap spotlight-bg">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCilwA5lOUWwLburPI079myDq5l0JmDf0d3pP0PCxPSVLgOyoH5NTr91VMM0TqGHVkr5vUvTtMvUaVpSuSZSeerjqluIWhW1Mfl0jT1cW7Jh0R5c0jrhs_OCxUdJ5ybaEhfmUxt4zF8RY7TQ_THr9T5w9Vu0PIBQGVtcXE0_IXGFSyv6uGutO9rTyd6_q-3sCohawBy6C-MMDp7R_2DW5Q9A_-E0OcdWuvsrJ8ekdiOGKAfCIeFiKSztsTZTUJXnjT9QIOa0HbKMEw"
+                             alt="1986 Argentina away jersey — Hand of God match" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">1986 Argentina 'Azul' Heritage</h3>
+                        <p class="product-desc">Commemorative Issue &bull; Authenticated</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">$620.00</span>
+                            <button class="add-to-cart-btn" id="add-maradona-jersey" aria-label="Add 1986 Argentina jersey to cart">
+                                <span class="material-symbols-outlined" style="font-size:20px;">add</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 — Legacy Poster Series -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="product-card glass-card" id="product-poster-series">
+                    <div class="product-badge-wrap">
+                        <span class="common-badge">Common</span>
+                    </div>
+                    <div class="product-img-wrap spotlight-bg">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7OoKj1Fir7QcZBSGGfJ4aUHjRBXWISgXQy4TwAo3wvG7JqMK0RKMcaRQEHhfTwkFa9ME_YarDhyqNw-8dkk20PDmXQ8xsHV_JOXo_5XkPNBpAdtQDtk1DccYtgmd7BOfwN7UJHADzERSHvhCIAC746uPPCFonuzAPKKEiE3Q5GbMp59HogRIHRtLQYODMzCzB6GMdFb9BdqltC7dbErPrN_lm0mRPn--7e1ovu_-eTZ1Lz0mo37L0_3MOHnbtAvU98FT-FRw6sAw"
+                             alt="Legacy Eleven World Cup poster series — Jules Rimet trophy print" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Legacy Poster Series Vol. I</h3>
+                        <p class="product-desc">Limited Edition Silk Print</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">$45.00</span>
+                            <button class="add-to-cart-btn" id="add-poster-series" aria-label="Add Legacy Poster Series to cart">
+                                <span class="material-symbols-outlined" style="font-size:20px;">add</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- =====================================================================
+     SECTION 4 — THE MUSEUM OF MOMENTS
+     ===================================================================== -->
+<section class="container-xl px-4" id="museum-of-moments"
+         style="padding-top:128px; padding-bottom:128px;">
+
+    <div class="text-center mb-5">
+        <h2 class="font-headline text-white-custom text-uppercase"
+            style="font-size:clamp(36px,5vw,72px); font-weight:700; letter-spacing:-0.02em; line-height:1;">
+            The Museum of Moments
+        </h2>
+        <div style="height:4px; width:96px; background:var(--primary-gold); margin:20px auto 0;"></div>
+    </div>
+
+    <div class="row g-4">
+
+        <!-- Moment 1 — Hand of God, Mexico 1986 -->
+        <div class="col-12 col-md-4">
+            <div class="moment-card" id="moment-hand-of-god">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmq1CRD0ziUrj6U4W5swbpyKZYfGuirmFgGVz2RIiL3TjaxlYs9C_I9pUPFR1nS6-gb-ZJkGWtI0RSyZbYYJpncgmfVvDP9FZKurEydcww9Vi0-rM8cKh_hJq-nZ9oVghXkSkkdfX4UEBzx_6A3BCZve6SnO0FYhJeotUXnot5IvhxJlCNTGL_3MImsdrHtg7uVyBDPIdaFe0NDZ8Du-nmtJII1IVa7wJ1yA5yETAc4fC6fVOERH8aGpaoHzDfRfBSA74BUyTtCIk"
+                     alt="The Hand of God — Maradona 1986 World Cup iconic moment" />
+                <div class="moment-overlay"></div>
+                <div class="moment-info">
+                    <span class="moment-era">Mexico 1986</span>
+                    <h3 class="moment-title">The Hand of God</h3>
+                    <p class="moment-text">
+                        A moment that transcended football. Diego Maradona's controversial yet brilliant goal
+                        that etched his name into eternity.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Moment 2 — The King's Debut, Sweden 1958 -->
+        <div class="col-12 col-md-4">
+            <div class="moment-card" id="moment-pele-debut">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzIQKlm1mYSIF2r1is9iwYTE77lBCcxGq4qXAqqMgJ7qYzOzLu5fGS7f-Ulv71ybf1WcrMqv89IjM8NKcYvFZQqm0HYGCVMyP8AktLeEOnf-v7_tMe1LyiK0aSykkecz5qF5ZZcbB-Gj8Iv53OAmSRaeAkEkv37fJsFscQqH2tXnC4zBcnfUICgEMm6YsNTbkBaJWYO32FerhApR2iECXl6RtQwb0_Qyc-oH2RSdTA5VOhxT8hXnpwBgBtjRpi9aOL3IEHj4aXNHM"
+                     alt="Pelé celebrating his debut at the 1958 World Cup in Sweden" />
+                <div class="moment-overlay"></div>
+                <div class="moment-info">
+                    <span class="moment-era">Sweden 1958</span>
+                    <h3 class="moment-title">The King's Debut</h3>
+                    <p class="moment-text">
+                        The 17-year-old prodigy who stunned the world. This artifact commemorates
+                        the beginning of the most storied career in history.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Moment 3 — Host Nation Glory, France 1998 -->
+        <div class="col-12 col-md-4">
+            <div class="moment-card" id="moment-france-1998">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAyDYvhMzFCjznb4ERIO9eh3Ws7KDOx2u8LFTHPoje9RZz_bny_GBvlT7VvvqV8TIIG2ltfaUYf4PVENuQFr2OnarCzVa6Gru1375fUgktTMzMZ6E1HirdBE5LMyGknl5idnxqjrlPsMxvASNvpzCH0FhWJSXKvY8_yb_re1tSBXiXPqvRtMzMcm9jZ6jJrGKjZIDvxTPQHyyLlIHaN8GKjmxbxYAfug7heN9ZQ9UgwP__n3-oj3dGw_KtUCNLrgzXbilKQiRljB8"
+                     alt="France 1998 World Cup final — Stade de France" />
+                <div class="moment-overlay"></div>
+                <div class="moment-info">
+                    <span class="moment-era">France 1998</span>
+                    <h3 class="moment-title">Host Nation Glory</h3>
+                    <p class="moment-text">
+                        Zidane's headers and the roar of Paris. Explore the collection that
+                        captures the spirit of the '98 world champions.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- =====================================================================
+     SECTION 5 — JOIN THE VAULT (Newsletter)
+     ===================================================================== -->
+<section class="container-xl px-4 pb-5" id="join-the-vault">
+    <div class="vault-section-inner">
+        <div class="vault-glow-top" aria-hidden="true"></div>
+        <div class="vault-glow-bottom" aria-hidden="true"></div>
+
+        <h2 class="vault-title">JOIN THE ELITE COLLECTORS</h2>
+        <p class="vault-subtitle">
+            Subscribe to receive early access to 'Legacy Drops' and exclusive insights
+            into the world's most valuable football artifacts.
+        </p>
+
+        <form class="vault-form" id="vault-form" novalidate>
+            <input class="vault-email-input"
+                   type="email"
+                   id="vault-email-input"
+                   placeholder="ENTER YOUR EMAIL"
+                   autocomplete="email"
+                   required
+                   aria-label="Email address for vault subscription" />
+            <button type="submit" class="vault-submit-btn" id="vault-submit-btn">
+                Join The Vault
+            </button>
+        </form>
+    </div>
+</section>

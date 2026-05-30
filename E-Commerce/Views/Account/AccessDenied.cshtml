@@ -1,0 +1,22 @@
+@{
+    ViewData["Title"] = "Access Denied";
+    Layout = "_LegacyElevenLayout";
+}
+
+<section class="auth-section-fullscreen d-flex align-items-center justify-content-center">
+    <div class="glass-card p-5 w-100 max-w-520 text-center relative">
+        <div class="auth-accent-line"></div>
+        <div class="mb-4">
+            <span class="material-symbols-outlined text-danger" style="font-size: 64px;">gpp_bad</span>
+        </div>
+        <h2 class="auth-title text-danger mb-3">ACCESS RESTRICTED</h2>
+        <p class="auth-subtitle mb-4">
+            Your credentials do not possess the clearance required to enter this section of the vault.
+            This area is restricted to Authorized Museum Administrators only.
+        </p>
+        <div class="d-flex flex-column gap-2 justify-content-center">
+            <a href="/" class="btn btn-outline-warning rounded-0 py-3 uppercase fw-bold">Return to Exhibition</a>
+            <a asp-controller="Account" asp-action="Login" class="btn btn-warning rounded-0 py-3 uppercase fw-bold text-black gold-glow">Authenticate as Admin</a>
+        </div>
+    </div>
+</section>

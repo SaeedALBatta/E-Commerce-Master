@@ -1,0 +1,136 @@
+@{
+    ViewData["Title"] = "P2P Marketplace";
+    Layout = "_LegacyElevenLayout";
+}
+
+<section class="py-5" style="margin-top: 40px;">
+    <div class="container-xl px-4">
+        <!-- Header -->
+        <div class="mb-5 d-flex justify-content-between align-items-center flex-wrap gap-3">
+            <div>
+                <span class="section-eyebrow">Peer-To-Peer</span>
+                <h1 class="section-title text-white">LIVE MARKETPLACE</h1>
+                <p class="text-muted max-w-md m-0">Trade rare football assets directly with global collectors in our secure, decentralized auction space.</p>
+            </div>
+            <div>
+                <button class="btn btn-warning rounded-0 px-4 py-3 fw-bold text-black gold-glow"><span class="material-symbols-outlined align-middle me-1">add_circle</span>CREATE A LISTING</button>
+            </div>
+        </div>
+
+        <div class="row g-4">
+            <!-- Sidebar Filters -->
+            <div class="col-12 col-lg-3">
+                <div class="glass-card p-4">
+                    <h4 class="font-headline text-white mb-4">FILTER ITEMS</h4>
+                    
+                    <div class="mb-4">
+                        <label class="form-label text-muted text-sm uppercase">Category</label>
+                        <select class="form-select bg-dark border-secondary text-white rounded-0">
+                            <option>All Categories</option>
+                            <option>Jerseys</option>
+                            <option>Tickets</option>
+                            <option>Autographs</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label text-muted text-sm uppercase">Rarity</label>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="check-legendary" checked>
+                            <label class="form-check-label text-white" for="check-legendary">Legendary</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="checkbox" id="check-rare">
+                            <label class="form-check-label text-white" for="check-rare">Rare</label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="check-common">
+                            <label class="form-check-label text-white" for="check-common">Common</label>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label text-muted text-sm uppercase">Price Range</label>
+                        <div class="d-flex gap-2">
+                            <input type="text" class="form-control bg-dark border-secondary text-white rounded-0" placeholder="Min" />
+                            <input type="text" class="form-control bg-dark border-secondary text-white rounded-0" placeholder="Max" />
+                        </div>
+                    </div>
+
+                    <button class="btn btn-outline-warning w-100 rounded-0 mt-3 text-white">RESET ALL FILTERS</button>
+                </div>
+            </div>
+
+            <!-- Live Listings Grid -->
+            <div class="col-12 col-lg-9">
+                <div class="row g-4">
+                    <!-- Marketplace Product 1 -->
+                    <div class="col-12 col-md-6">
+                        <div class="glass-card overflow-hidden">
+                            <div class="row g-0">
+                                <div class="col-5 spotlight-bg p-3 d-flex align-items-center">
+                                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCesjMZlTwu8Y4Com3P8LAU-3QiASmJC6OX09Kya1kzORJuenLo9kY3G6NaReqK_G3r6dj7xlBKEeuk5Ijy4g3E-HCX_nmqxtg4bSW7idKgUAzRoht8gOg22yzTesiHg6-AOD_pTr_-TfCdJpM5btGhDyN3nAzaUiaElPgu6lotjwPyCxJEDh0CqpCUJr02ZO_63FWx0Ftib2nfQwzPnOMEiVPG-UutmWVmbYeewJEYxdN1m5W3q5fPzZ12mLGYEe9NzTXzHoYf9BI" 
+                                         class="w-100 object-contain" alt="Brazil Relic" style="max-height: 180px;" />
+                                </div>
+                                <div class="col-7 p-3 d-flex flex-column justify-content-between">
+                                    <div>
+                                        <div class="d-flex justify-content-between align-items-start mb-2">
+                                            <span class="legendary-badge px-2 py-0" style="font-size: 8px;">Legendary</span>
+                                            <span class="text-success text-sm fw-bold">Live Bid</span>
+                                        </div>
+                                        <h4 class="font-headline text-white mb-1" style="font-size: 20px;">1970 Signed Pelé Frame</h4>
+                                        <p class="text-muted text-sm mb-0">Seller: @@TrophyVault</p>
+                                    </div>
+                                    <div class="mt-3">
+                                        <div class="d-flex justify-content-between">
+                                            <span class="text-muted text-xs">Current Bid</span>
+                                            <span class="text-muted text-xs">Ends In</span>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-baseline">
+                                            <span class="text-warning font-headline" style="font-size: 22px;">$1,420.00</span>
+                                            <span class="text-white text-sm">04h : 22m</span>
+                                        </div>
+                                        <button class="btn btn-warning w-100 rounded-0 mt-3 btn-sm text-black fw-bold">PLACE A BID</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Marketplace Product 2 -->
+                    <div class="col-12 col-md-6">
+                        <div class="glass-card overflow-hidden">
+                            <div class="row g-0">
+                                <div class="col-5 spotlight-bg p-3 d-flex align-items-center">
+                                    <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCilwA5lOUWwLburPI079myDq5l0JmDf0d3pP0PCxPSVLgOyoH5NTr91VMM0TqGHVkr5vUvTtMvUaVpSuSZSeerjqluIWhW1Mfl0jT1cW7Jh0R5c0jrhs_OCxUdJ5ybaEhfmUxt4zF8RY7TQ_THr9T5w9Vu0PIBQGVtcXE0_IXGFSyv6uGutO9rTyd6_q-3sCohawBy6C-MMDp7R_2DW5Q9A_-E0OcdWuvsrJ8ekdiOGKAfCIeFiKSztsTZTUJXnjT9QIOa0HbKMEw" 
+                                         class="w-100 object-contain" alt="Argentina Relic" style="max-height: 180px;" />
+                                </div>
+                                <div class="col-7 p-3 d-flex flex-column justify-content-between">
+                                    <div>
+                                        <div class="d-flex justify-content-between align-items-start mb-2">
+                                            <span class="legendary-badge px-2 py-0" style="font-size: 8px;">Legendary</span>
+                                            <span class="text-success text-sm fw-bold">Live Bid</span>
+                                        </div>
+                                        <h4 class="font-headline text-white mb-1" style="font-size: 20px;">Maradona '86 Azul Away</h4>
+                                        <p class="text-muted text-sm mb-0">Seller: @@MaradonaFans</p>
+                                    </div>
+                                    <div class="mt-3">
+                                        <div class="d-flex justify-content-between">
+                                            <span class="text-muted text-xs">Current Bid</span>
+                                            <span class="text-muted text-xs">Ends In</span>
+                                        </div>
+                                        <div class="d-flex justify-content-between align-items-baseline">
+                                            <span class="text-warning font-headline" style="font-size: 22px;">$2,100.00</span>
+                                            <span class="text-white text-sm">08h : 10m</span>
+                                        </div>
+                                        <button class="btn btn-warning w-100 rounded-0 mt-3 btn-sm text-black fw-bold">PLACE A BID</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

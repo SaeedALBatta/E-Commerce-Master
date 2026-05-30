@@ -1,0 +1,80 @@
+@{
+    ViewData["Title"] = "Shopping Cart";
+    Layout = "_LegacyElevenLayout";
+}
+
+<section class="py-5" style="margin-top: 40px;">
+    <div class="container-xl px-4">
+        <!-- Progress Steps -->
+        <div class="d-flex justify-content-center align-items-center gap-3 mb-5 flex-wrap">
+            <span class="text-warning font-headline fw-bold uppercase" style="font-size: 18px;">01. Shopping Cart</span>
+            <span class="text-muted material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+            <span class="text-muted font-headline uppercase" style="font-size: 18px;">02. Payment & Checkout</span>
+            <span class="text-muted material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+            <span class="text-muted font-headline uppercase" style="font-size: 18px;">03. Secure Vault Receipt</span>
+        </div>
+
+        <div class="row g-4">
+            <!-- Cart Items List -->
+            <div class="col-12 col-lg-8">
+                <div class="glass-card p-4 mb-4">
+                    <h3 class="font-headline text-white mb-4" style="font-weight: 500;">SECURED ARTIFACTS</h3>
+                    
+                    <div class="d-flex align-items-center justify-content-between border-bottom border-white/5 py-4 flex-wrap gap-3">
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="spotlight-bg p-2 rounded border border-white/5" style="width: 80px; height: 80px;">
+                                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCesjMZlTwu8Y4Com3P8LAU-3QiASmJC6OX09Kya1kzORJuenLo9kY3G6NaReqK_G3r6dj7xlBKEeuk5Ijy4g3E-HCX_nmqxtg4bSW7idKgUAzRoht8gOg22yzTesiHg6-AOD_pTr_-TfCdJpM5btGhDyN3nAzaUiaElPgu6lotjwPyCxJEDh0CqpCUJr02ZO_63FWx0Ftib2nfQwzPnOMEiVPG-UutmWVmbYeewJEYxdN1m5W3q5fPzZ12mLGYEe9NzTXzHoYf9BI" 
+                                     class="w-100 h-100 object-contain" alt="Brazil Jersey" />
+                            </div>
+                            <div>
+                                <span class="legendary-badge px-2 py-0 mb-1" style="font-size: 8px;">Legendary</span>
+                                <h5 class="text-white font-headline m-0" style="font-size: 20px;">1970 Brazil 'Signature' Edition</h5>
+                                <span class="text-muted text-xs">Size: L • Replica</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-4">
+                            <div class="d-flex align-items-center border border-white/20 bg-black">
+                                <button class="btn btn-dark btn-sm rounded-0 border-0">-</button>
+                                <span class="text-white px-3 font-headline">1</span>
+                                <button class="btn btn-dark btn-sm rounded-0 border-0">+</button>
+                            </div>
+                            <span class="text-warning font-headline" style="font-size: 22px;">$499.00</span>
+                            <button class="btn btn-outline-danger border-0"><span class="material-symbols-outlined text-sm align-middle">close</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <a asp-controller="Home" asp-action="Shop" class="btn btn-outline-warning text-white rounded-0 px-4 py-3"><span class="material-symbols-outlined align-middle me-1">arrow_back</span>CONTINUE SHOPPING</a>
+            </div>
+
+            <!-- Pricing Summary Card -->
+            <div class="col-12 col-lg-4">
+                <div class="glass-card p-4">
+                    <h3 class="font-headline text-white mb-4" style="font-weight: 500;">ORDER VALUATION</h3>
+                    
+                    <div class="d-flex justify-content-between py-2 border-bottom border-white/5">
+                        <span class="text-muted">Subtotal</span>
+                        <span class="text-white fw-bold font-headline">$499.00</span>
+                    </div>
+
+                    <div class="d-flex justify-content-between py-2 border-bottom border-white/5">
+                        <span class="text-muted">Collector Insurance</span>
+                        <span class="text-success fw-bold uppercase">Complimentary</span>
+                    </div>
+
+                    <div class="d-flex justify-content-between py-2 mb-4">
+                        <span class="text-muted">Global Insured Shipping</span>
+                        <span class="text-success fw-bold uppercase">Complimentary</span>
+                    </div>
+
+                    <div class="d-flex justify-content-between py-3 border-top border-white/10 mb-4 align-items-baseline">
+                        <span class="text-white uppercase font-headline" style="font-size: 18px;">ESTIMATED TOTAL</span>
+                        <span class="text-warning font-headline" style="font-size: 32px;">$499.00</span>
+                    </div>
+
+                    <a asp-controller="Cart" asp-action="Checkout" class="btn btn-warning rounded-0 w-100 py-3 fw-bold text-black gold-glow uppercase">PROCEED TO SECURE CHECKOUT <span class="material-symbols-outlined align-middle ms-1">lock</span></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

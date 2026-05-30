@@ -1,0 +1,239 @@
+@{
+    ViewData["Title"] = "Secure Vault Portfolio";
+    Layout = "_LegacyElevenLayout";
+}
+
+<!-- Security backgrounds / styles referenced from custom home.css -->
+<div class="fixed top-0 start-50 translate-middle-x w-100 max-w-7xl h-100 spotlight-bg pointer-events-none opacity-50"></div>
+
+<section class="page-section relative z-10">
+    <div class="container-xl px-4">
+        <!-- Hero Header -->
+        <div class="mb-5 text-center text-md-start">
+            <span class="section-eyebrow">Personal Repository</span>
+            <h1 class="section-title text-white uppercase tracking-tighter display-4">SECURE VAULT</h1>
+            <p class="text-muted max-w-2xl">Access your high-security portfolio of verified football artifacts and digital collectibles. Every item here is authenticated by Legacy Eleven.</p>
+        </div>
+
+        <!-- Bento Grid: Portfolio Stats -->
+        <div class="row g-4 mb-5">
+            <!-- Main Chart Card -->
+            <div class="col-12 col-lg-8">
+                <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
+                    <div class="d-flex justify-content-between align-items-start mb-4">
+                        <div>
+                            <span class="text-warning font-label-bold text-xs uppercase tracking-widest block mb-1">Total Portfolio Value</span>
+                            <h2 class="font-headline text-white m-0 display-5">$1,482,094.00</h2>
+                            <div class="d-flex align-items-center gap-2 mt-2">
+                                <span class="text-success flex items-center font-label-bold">
+                                    <span class="material-symbols-outlined text-sm align-middle me-1">trending_up</span> +12.4%
+                                </span>
+                                <span class="text-muted text-xs">vs last month</span>
+                             </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            <button class="btn btn-dark btn-sm rounded-0 text-white px-3 font-label-bold">1W</button>
+                            <button class="btn btn-warning btn-sm rounded-0 text-black fw-bold px-3 font-label-bold gold-glow">1M</button>
+                            <button class="btn btn-dark btn-sm rounded-0 text-white px-3 font-label-bold">ALL</button>
+                        </div>
+                    </div>
+
+                    <!-- SVG Chart Visualization -->
+                    <div class="d-flex align-items-end w-100 pt-4" style="height: 180px; gap: 8px;">
+                        <div class="vault-chart-bar w-100" style="height: 50%;"></div>
+                        <div class="vault-chart-bar w-100" style="height: 66%;"></div>
+                        <div class="vault-chart-bar w-100" style="height: 33%;"></div>
+                        <div class="vault-chart-bar w-100" style="height: 75%;"></div>
+                        <div class="vault-chart-bar w-100" style="height: 100%;"></div>
+                        <div class="vault-chart-bar w-100" style="height: 80%;"></div>
+                        <div class="vault-chart-bar-active w-100" style="height: 83.3%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Asset Breakdown -->
+            <div class="col-12 col-lg-4">
+                <div class="glass-card p-4 h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <h3 class="font-headline text-white mb-4 fs-4 fw-normal">ASSET BREAKDOWN</h3>
+                        <div class="space-y-4">
+                            <!-- Jerseys -->
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-white font-label-bold text-xs uppercase">Match-Worn Jerseys</span>
+                                    <span class="text-muted text-xs">42%</span>
+                                </div>
+                                <div class="progress rounded-0 bg-dark" style="height: 6px;">
+                                    <div class="progress-bar bg-warning" style="width: 42%;"></div>
+                                </div>
+                            </div>
+                            <!-- Historic Balls -->
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-white font-label-bold text-xs uppercase">Historic Balls</span>
+                                    <span class="text-muted text-xs">28%</span>
+                                </div>
+                                <div class="progress rounded-0 bg-dark" style="height: 6px;">
+                                    <div class="progress-bar bg-success" style="width: 28%;"></div>
+                                </div>
+                            </div>
+                            <!-- Rare Memorabilia -->
+                            <div class="mb-3">
+                                <div class="d-flex justify-content-between mb-1">
+                                    <span class="text-white font-label-bold text-xs uppercase">Rare Memorabilia</span>
+                                    <span class="text-muted text-xs">30%</span>
+                                </div>
+                                <div class="progress rounded-0 bg-dark" style="height: 6px;">
+                                    <div class="progress-bar bg-secondary" style="width: 30%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-outline-warning w-100 rounded-0 mt-4 text-white py-3 fw-bold text-xs uppercase tracking-widest">VIEW INVENTORY REPORT</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section: Recently Secured -->
+        <div class="mb-5">
+            <div class="d-flex justify-content-between align-items-end mb-4 flex-wrap gap-2">
+                <h2 class="font-headline text-white uppercase m-0 fs-3 fw-semibold">RECENTLY SECURED</h2>
+                <a class="text-warning font-label-bold flex items-center gap-2 hover:underline text-xs uppercase tracking-wider" href="#">
+                    MANAGE ALL ASSETS <span class="material-symbols-outlined text-sm align-middle">arrow_forward</span>
+                </a>
+            </div>
+
+            <div class="row g-4">
+                <!-- Asset 1 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="glass-card overflow-hidden group">
+                        <div class="vault-asset-card-img relative">
+                            <img class="w-100 h-100 object-cover" 
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtNBPKMtekzW46XeegjjLC1-FWay1R2n9iqfo6ukHutkcimpzhpYXmD02mX2jfvtQH05XCe0kwG5Daa14Y2RVtaIXozhGb6WqhKzwyN_jSDIuPywHPNSppMJ1gDM5Bvh4H6Ml_LDepmaMmcEEiOIE4QgcynC8w9qyzdt9JcOsYQOEh-NQnsUSXzWKyt-PoPDfpHEVZX4JCRdnn2CDHeA_GTIFVIGNk6YIsg6l10OuZ7xw-ZeWJ-yTxBzT3vw7J4CfrlY0V4fJiss4" alt="Maradona Jersey" />
+                            <span class="position-absolute top-0 start-0 bg-warning text-black font-label-bold px-3 py-1 text-xs uppercase">Legendary</span>
+                        </div>
+                        <div class="p-4">
+                            <span class="text-muted text-xs uppercase font-label-bold mb-1 d-block">Jersey • Argentina 1986</span>
+                            <h4 class="font-headline text-white mb-3 fs-5">D. Maradona Match Worn</h4>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="font-headline text-warning fs-5">$420,000</span>
+                                <span class="text-success text-xs font-label-bold"><span class="material-symbols-outlined text-xs align-middle">verified</span> Verified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Asset 2 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="glass-card overflow-hidden group">
+                        <div class="vault-asset-card-img relative">
+                            <img class="w-100 h-100 object-cover" 
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD7wB3G78h9ZY_AIFyoRbm9MjXhIGFLvk5qQBvO319ZhW-oOC6KnOarr6t9HT2fowxtXNbevz3SjYS_fn6eUWbM000Wkb3_CLTLg5YN4VzPBnXdxx1UglWXh8aw8QMCutwZBgrnqCrRunItRExG-6JLwRnV0lbwAj6Wg_K6jGVuMS_flC6DqyJK3dcHJihnK7L2PrJr2CZFDPZPaAwzJADIbxk0DV9DsM73fX_FySyd7zB4s_yVrh4aEOEETKQz4cwySFjfOde9oI" alt="Al Rihla Ball" />
+                            <span class="position-absolute top-0 start-0 bg-success text-dark font-label-bold px-3 py-1 text-xs uppercase">Rare</span>
+                        </div>
+                        <div class="p-4">
+                            <span class="text-muted text-xs uppercase font-label-bold mb-1 d-block">Official Ball • Qatar 2022</span>
+                            <h4 class="font-headline text-white mb-3 fs-5">Al Rihla Final Edition</h4>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="font-headline text-warning fs-5">$12,400</span>
+                                <span class="text-success text-xs font-label-bold"><span class="material-symbols-outlined text-xs align-middle">verified</span> Verified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Asset 3 -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="glass-card overflow-hidden group">
+                        <div class="vault-asset-card-img relative">
+                            <img class="w-100 h-100 object-cover" 
+                                 src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsRt766APgBqbwXWUad8JKsrMZGnbOVUx4W731_-cPZIAJOrfksO4gxi5kjeFh0NJR1C-kSbky2CEA6hPgE6WG2DSN2UDZsXOdAeryuXS-TknBOxsThUZ7myy4lvA-KOXC2PWqV8p8nmnipKGvt9Qusy53hczE2TQVEVgzsL9WfjN2julV932O4sjWP9EPC9WgZifEXhIDPZrdAAXINvBo9yhepf-qchDTnCxeau7sqssmDhJBukXVaptddZeQWsihYMq9-ZT19wA" alt="Mexico Ticket" />
+                            <span class="position-absolute top-0 start-0 bg-success text-dark font-label-bold px-3 py-1 text-xs uppercase">Rare</span>
+                        </div>
+                        <div class="p-4">
+                            <span class="text-muted text-xs uppercase font-label-bold mb-1 d-block">Ticket • Mexico 1970</span>
+                            <h4 class="font-headline text-white mb-3 fs-5">Brazil vs Italy Final</h4>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="font-headline text-warning fs-5">$8,500</span>
+                                <span class="text-success text-xs font-label-bold"><span class="material-symbols-outlined text-xs align-middle">verified</span> Verified</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add New -->
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="glass-card vault-add-card d-flex flex-column align-items-center justify-content-center p-4 text-center cursor-pointer">
+                        <div class="vault-add-icon mb-3">
+                            <span class="material-symbols-outlined fs-3 text-muted">add</span>
+                        </div>
+                        <h4 class="font-headline text-white mb-2 fs-5">Secure New Asset</h4>
+                        <p class="text-muted text-xs">Transfer items from marketplace or external vault.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Security Activity Log -->
+        <div class="glass-card p-4">
+            <div class="d-flex align-items-center gap-3 mb-4">
+                <span class="material-symbols-outlined text-warning fs-4">security</span>
+                <h3 class="font-headline text-white m-0 fs-4 fw-normal">SECURITY ACTIVITY</h3>
+            </div>
+            
+            <div class="d-flex flex-column gap-3">
+                <!-- Activity 1 -->
+                <div class="d-flex justify-content-between align-items-center border-bottom border-white/5 pb-3 flex-wrap gap-2">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="vault-activity-icon vault-activity-icon-success">
+                            <span class="material-symbols-outlined text-success text-sm">lock_open</span>
+                        </div>
+                        <div>
+                            <div class="text-white font-label-bold text-sm">Vault Access Granted</div>
+                            <div class="text-muted text-xs">IP: 192.168.1.104 • London, UK</div>
+                        </div>
+                    </div>
+                    <div class="text-end">
+                        <span class="text-white text-xs d-block">Today, 09:42 AM</span>
+                        <span class="text-success text-xs font-label-bold uppercase">Success</span>
+                    </div>
+                </div>
+
+                <!-- Activity 2 -->
+                <div class="d-flex justify-content-between align-items-center border-bottom border-white/5 pb-3 flex-wrap gap-2">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="vault-activity-icon vault-activity-icon-gold">
+                            <span class="material-symbols-outlined text-warning text-sm">verified_user</span>
+                        </div>
+                        <div>
+                            <div class="text-white font-label-bold text-sm">Asset Verified: Maradona '86</div>
+                            <div class="text-muted text-xs">Blockchain Certificate #A82-F91</div>
+                        </div>
+                    </div>
+                    <div class="text-end">
+                        <span class="text-white text-xs d-block">Yesterday, 14:15 PM</span>
+                        <span class="text-warning text-xs font-label-bold uppercase">Certified</span>
+                    </div>
+                </div>
+
+                <!-- Activity 3 -->
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="vault-activity-icon vault-activity-icon-neutral">
+                            <span class="material-symbols-outlined text-muted text-sm">sync</span>
+                        </div>
+                        <div>
+                            <div class="text-white font-label-bold text-sm">Market Valuation Update</div>
+                            <div class="text-muted text-xs">Portfolio indexed across 12 marketplaces</div>
+                        </div>
+                    </div>
+                    <div class="text-end">
+                        <span class="text-white text-xs d-block">Oct 24, 2026</span>
+                        <span class="text-muted text-xs font-label-bold uppercase">Routine</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,245 @@
+@{
+    ViewData["Title"] = "Secure Checkout";
+    Layout = "_LegacyElevenLayout";
+}
+
+<section class="py-5 page-section">
+    <div class="container-xl px-4">
+
+        <!-- Breadcrumb / Progress -->
+        <nav class="d-flex align-items-center gap-3 mb-5 flex-wrap" aria-label="Checkout steps">
+            <span class="text-muted font-label-bold text-xs uppercase">Cart</span>
+            <span class="material-symbols-outlined text-muted" style="font-size:16px;">chevron_right</span>
+            <span class="text-muted font-label-bold text-xs uppercase">Shipping</span>
+            <span class="material-symbols-outlined text-muted" style="font-size:16px;">chevron_right</span>
+            <span class="text-warning font-label-bold text-xs uppercase fw-bold">Payment</span>
+        </nav>
+
+        <div class="row g-5 align-items-start">
+
+            <!-- ===================== LEFT: Forms ===================== -->
+            <div class="col-12 col-lg-7">
+
+                <!-- Shipping Section -->
+                <section class="mb-5">
+                    <h2 class="font-headline text-white mb-4 d-flex align-items-center gap-2" style="font-size:28px;">
+                        <span class="material-symbols-outlined text-warning">local_shipping</span>
+                        Shipping Information
+                    </h2>
+                    <div class="glass-card p-4">
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <label class="form-label text-muted text-xs uppercase fw-bold letter-space-wide">First Name</label>
+                                <input type="text"
+                                       id="checkout-first-name"
+                                       class="form-control checkout-form-input rounded-0"
+                                       placeholder="John" />
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label class="form-label text-muted text-xs uppercase fw-bold letter-space-wide">Last Name</label>
+                                <input type="text"
+                                       id="checkout-last-name"
+                                       class="form-control checkout-form-input rounded-0"
+                                       placeholder="Doe" />
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-muted text-xs uppercase fw-bold letter-space-wide">Street Address</label>
+                                <input type="text"
+                                       id="checkout-address"
+                                       class="form-control checkout-form-input rounded-0"
+                                       placeholder="Museum Way, 11" />
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <label class="form-label text-muted text-xs uppercase fw-bold letter-space-wide">City</label>
+                                <input type="text"
+                                       id="checkout-city"
+                                       class="form-control checkout-form-input rounded-0"
+                                       placeholder="Doha" />
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <label class="form-label text-muted text-xs uppercase fw-bold letter-space-wide">Postal Code</label>
+                                <input type="text"
+                                       id="checkout-postal"
+                                       class="form-control checkout-form-input rounded-0"
+                                       placeholder="00000" />
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <label class="form-label text-muted text-xs uppercase fw-bold letter-space-wide">Country</label>
+                                <select id="checkout-country" class="form-select checkout-form-input rounded-0">
+                                    <option>Qatar</option>
+                                    <option>United Kingdom</option>
+                                    <option>Brazil</option>
+                                    <option>United States</option>
+                                    <option>Germany</option>
+                                    <option>France</option>
+                                    <option>Argentina</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Payment Section -->
+                <section>
+                    <h2 class="font-headline text-white mb-4 d-flex align-items-center gap-2" style="font-size:28px;">
+                        <span class="material-symbols-outlined text-warning">account_balance_wallet</span>
+                        Payment Method
+                    </h2>
+                    <div class="glass-card p-4">
+
+                        <!-- Express Checkout -->
+                        <div class="row g-3 mb-4">
+                            <div class="col-6">
+                                <button id="btn-apple-pay"
+                                        class="btn w-100 py-3 fw-bold d-flex align-items-center justify-content-center gap-2"
+                                        style="background:#000;color:#fff;border:1px solid rgba(255,255,255,0.15);">
+                                    <span class="material-symbols-outlined" style="font-size:18px;">apple</span>
+                                    Apple Pay
+                                </button>
+                            </div>
+                            <div class="col-6">
+                                <button id="btn-google-pay"
+                                        class="btn w-100 py-3 fw-bold d-flex align-items-center justify-content-center gap-2"
+                                        style="background:#fff;color:#000;border:1px solid rgba(0,0,0,0.15);">
+                                    <span style="color:#4285F4;font-weight:900;">G</span>Pay
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Divider -->
+                        <div class="position-relative text-center mb-4">
+                            <hr class="border-white/10" />
+                            <span class="position-absolute top-50 start-50 translate-middle px-3"
+                                  style="background:rgba(20,23,28,0.95);color:var(--text-muted);font-size:11px;font-weight:700;letter-spacing:.1em;">
+                                OR PAY BY CARD
+                            </span>
+                        </div>
+
+                        <!-- Card Fields -->
+                        <div class="mb-3">
+                            <label class="form-label text-muted text-xs uppercase fw-bold letter-space-wide">Card Information</label>
+                            <div class="checkout-card-group glass-card p-3">
+                                <div class="d-flex align-items-center gap-2 mb-3">
+                                    <span class="material-symbols-outlined text-muted" style="font-size:20px;">credit_card</span>
+                                    <input type="text"
+                                           id="checkout-card-number"
+                                           class="form-control checkout-form-input rounded-0 border-0 p-0 flex-grow-1"
+                                           placeholder="1234 5678 1234 5678"
+                                           maxlength="19" />
+                                </div>
+                                <hr class="border-white/10 my-0 mb-3" />
+                                <div class="d-flex align-items-center gap-3">
+                                    <input type="text"
+                                           id="checkout-expiry"
+                                           class="form-control checkout-form-input rounded-0 border-0 p-0"
+                                           placeholder="MM / YY" />
+                                    <div style="width:1px;height:16px;background:rgba(255,255,255,0.1);"></div>
+                                    <input type="text"
+                                           id="checkout-cvc"
+                                           class="form-control checkout-form-input rounded-0 border-0 p-0"
+                                           placeholder="CVC" />
+                                    <span class="material-symbols-outlined text-muted" style="font-size:18px;">help</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Save card -->
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="checkout-save-card" />
+                            <label class="form-check-label text-muted" for="checkout-save-card" style="font-size:15px;">
+                                Save card for future football treasures
+                            </label>
+                        </div>
+
+                        <!-- SSL badge -->
+                        <div class="d-flex align-items-center justify-content-between pt-3 border-top border-white/10 opacity-50">
+                            <div class="d-flex align-items-center gap-2 text-muted" style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;">
+                                <span class="material-symbols-outlined" style="font-size:14px;">shield</span>
+                                256-Bit SSL Encrypted
+                            </div>
+                            <div class="d-flex gap-3 text-muted">
+                                <span class="material-symbols-outlined">payments</span>
+                                <span class="material-symbols-outlined">universal_currency_alt</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- ===================== RIGHT: Order Summary ===================== -->
+            <div class="col-12 col-lg-5">
+                <div class="glass-card p-4 position-sticky" style="top:100px;">
+                    <h3 class="font-headline text-white mb-4" style="font-size:24px;">Order Summary</h3>
+
+                    <!-- Item 1 -->
+                    <div class="d-flex gap-3 mb-4">
+                        <div class="checkout-order-thumb flex-shrink-0">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOi3MQNZa49DDdCgISEMmBxX5LQDhaLknlKilSa0sduUigIxFpEjdAScODrgsCFwYMAaXJI2akOdRM7--HfBROGvG5bkiW_nMxNVmAjNN-zU5trZpZJcxQ_lgLfz5HRK9iSYCUdWVLUfpZiCG8mtFJ-h9tlVmvUHEjwouRZ-3FodMtCMVUs6WfOZyL36YG8Bb_P9Z0CklH0vjDicYb75eEC_iQXT4u9YEhrJCfNGCt68sESQefz1us-HPATCDQCcjeQKjuPFAABQQ"
+                                 class="w-100 h-100 object-cover" alt="1970 Brazil Jersey" />
+                        </div>
+                        <div class="flex-grow-1">
+                            <p class="text-warning font-label-bold text-xs uppercase mb-1">LEGENDARY ARTIFACT</p>
+                            <p class="text-white fw-bold mb-0">1970 Brazil Jersey</p>
+                            <p class="text-muted" style="font-size:14px;">Authentic Reproduction</p>
+                        </div>
+                        <div class="text-end">
+                            <p class="text-white font-headline mb-0" style="font-size:18px;">$1,250.00</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="d-flex gap-3 mb-4">
+                        <div class="checkout-order-thumb flex-shrink-0">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN_bRqR2tmzhh8ns0y0oHpdaseZV7QsFrFGUUTc_VeGwqVFvdNiXRTc9feaH-DhPB0Mhih4iCnq91jfk5kriZlCoAO0WCcrRKF0AHjAWsl-24eX8CnrWhiPAJFSNtZKRBPfXMhFpbulpoUFJ3JkE1GFf7cL0gIeYxNtmQqnahIxC2ggUr9rXWcHbm8HVvyQR-_maBneM-9m74wW4uRGok5OsV8lwHkbu2PKaHRKgIy0a0a80mZ0y1IEdJrv9OxHhQKt2LHFFYqWyM"
+                                 class="w-100 h-100 object-cover" alt="Vintage 1930 Leather Ball" />
+                        </div>
+                        <div class="flex-grow-1">
+                            <p class="text-success font-label-bold text-xs uppercase mb-1">RARE DROP</p>
+                            <p class="text-white fw-bold mb-0">Vintage 1930 Leather Ball</p>
+                            <p class="text-muted" style="font-size:14px;">Limited Edition #8/50</p>
+                        </div>
+                        <div class="text-end">
+                            <p class="text-white font-headline mb-0" style="font-size:18px;">$450.00</p>
+                        </div>
+                    </div>
+
+                    <hr class="border-white/10" />
+
+                    <!-- Totals -->
+                    <div class="mb-4">
+                        <div class="d-flex justify-content-between text-muted py-2">
+                            <span>Subtotal</span>
+                            <span class="text-white">$1,700.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between text-muted py-2">
+                            <span>Insured Heritage Shipping</span>
+                            <span class="text-white">$45.00</span>
+                        </div>
+                        <div class="d-flex justify-content-between text-muted py-2">
+                            <span>Authentication Tax</span>
+                            <span class="text-white">$12.50</span>
+                        </div>
+                        <hr class="border-white/10 my-3" />
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="font-headline text-white text-uppercase" style="font-size:20px;">TOTAL</span>
+                            <span class="font-headline text-warning" style="font-size:28px;">$1,757.50</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA -->
+                    <button id="btn-complete-purchase"
+                            class="btn btn-warning w-100 py-3 fw-bold rounded-0 d-flex align-items-center justify-content-center gap-2 gold-glow"
+                            style="font-size:14px;letter-spacing:.1em;text-transform:uppercase;">
+                        <span class="material-symbols-outlined">verified_user</span>
+                        Complete Purchase
+                    </button>
+
+                    <p class="text-center mt-3 text-muted d-flex align-items-center justify-content-center gap-1" style="font-size:14px;">
+                        <span class="material-symbols-outlined" style="font-size:16px;">info</span>
+                        All sales final for Legendary artifacts.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

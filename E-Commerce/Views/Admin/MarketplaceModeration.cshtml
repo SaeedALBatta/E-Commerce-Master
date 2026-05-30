@@ -1,0 +1,64 @@
+@{
+    ViewData["Title"] = "Marketplace Moderation";
+    Layout = "_LegacyElevenLayout";
+}
+
+<section class="py-5" style="margin-top: 40px;">
+    <div class="container-xl px-4">
+        <!-- Admin Header -->
+        <div class="mb-5 text-center text-md-start">
+            <span class="section-eyebrow">Authority Portal</span>
+            <h1 class="section-title text-white">MARKETPLACE MODERATION</h1>
+            <p class="text-muted">Review peer-to-peer auction disputes, authenticate newly listed relics, and resolve trading claims.</p>
+        </div>
+
+        <!-- Admin Sub-Navigation -->
+        <div class="glass-card p-3 mb-5">
+            <div class="d-flex flex-wrap gap-2">
+                <a asp-controller="Admin" asp-action="Dashboard" class="btn btn-outline-warning text-white rounded-0 px-4">Vault Overview</a>
+                <a asp-controller="Admin" asp-action="UserManagement" class="btn btn-outline-warning text-white rounded-0 px-4">User Directory</a>
+                <a asp-controller="Admin" asp-action="MarketplaceModeration" class="btn btn-warning text-black fw-bold rounded-0 px-4 active gold-glow">Moderation Queue</a>
+                <a asp-controller="Admin" asp-action="ArtifactManagement" class="btn btn-outline-warning text-white rounded-0 px-4">Catalog Builder</a>
+            </div>
+        </div>
+
+        <!-- Moderation Queue -->
+        <div class="row g-4">
+            <!-- Dispute Item 1 -->
+            <div class="col-12 col-md-6">
+                <div class="glass-card p-4">
+                    <div class="d-flex justify-content-between mb-3 align-items-center">
+                        <span class="badge bg-warning text-dark rounded-0 font-headline">PENDING PHYSICAL VERIFICATION</span>
+                        <span class="text-muted text-xs">ID: #DISP-9921</span>
+                    </div>
+                    <h3 class="font-headline text-white mb-2" style="font-size: 22px;">1930 T-Model Ball Reproduction Claim</h3>
+                    <p class="text-muted text-sm mb-3">
+                        Seller <strong>@@TrophyCollector</strong> uploaded certification, requesting authenticity stamp for physical delivery matching serial #045.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-success rounded-0 w-50 fw-bold text-dark py-2">STAMP & APPROVE</button>
+                        <button class="btn btn-outline-danger rounded-0 w-50 text-white py-2">DECLINE & REPORT</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dispute Item 2 -->
+            <div class="col-12 col-md-6">
+                <div class="glass-card p-4 border-danger">
+                    <div class="d-flex justify-content-between mb-3 align-items-center">
+                        <span class="badge bg-danger text-dark rounded-0 font-headline">P2P BID DISPUTE</span>
+                        <span class="text-muted text-xs">ID: #DISP-9804</span>
+                    </div>
+                    <h3 class="font-headline text-white mb-2" style="font-size: 22px;">Maradona '86 Aztec Digital Relic</h3>
+                    <p class="text-muted text-sm mb-3">
+                        Buyer <strong>@@RelicHunter</strong> claims payment was validated via Stripe but Digital Vault delivery timed out.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-warning rounded-0 w-50 fw-bold text-black py-2 gold-glow">VALIDATE STRIPE & FORCE SEND</button>
+                        <button class="btn btn-outline-danger rounded-0 w-50 text-white py-2">REFUND COLLECTOR</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

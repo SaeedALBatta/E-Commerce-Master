@@ -1,0 +1,98 @@
+@{
+    ViewData["Title"] = "Admin Vault Dashboard";
+    Layout = "_LegacyElevenLayout";
+}
+
+<section class="py-5" style="margin-top: 40px;">
+    <div class="container-xl px-4">
+        <!-- Admin Header -->
+        <div class="mb-5 text-center text-md-start">
+            <span class="section-eyebrow">Authority Portal</span>
+            <h1 class="section-title text-white">ADMIN VAULT HUB</h1>
+            <p class="text-muted">Preservation controls, peer-to-peer moderation, and platform logistics center.</p>
+        </div>
+
+        <!-- Admin Sub-Navigation -->
+        <div class="glass-card p-3 mb-5">
+            <div class="d-flex flex-wrap gap-2">
+                <a asp-controller="Admin" asp-action="Dashboard" class="btn btn-warning text-black fw-bold rounded-0 px-4 active gold-glow">Vault Overview</a>
+                <a asp-controller="Admin" asp-action="UserManagement" class="btn btn-outline-warning text-white rounded-0 px-4">User Directory</a>
+                <a asp-controller="Admin" asp-action="MarketplaceModeration" class="btn btn-outline-warning text-white rounded-0 px-4">Moderation Queue</a>
+                <a asp-controller="Admin" asp-action="ArtifactManagement" class="btn btn-outline-warning text-white rounded-0 px-4">Catalog Builder</a>
+            </div>
+        </div>
+
+        <!-- Statistics Counters -->
+        <div class="row g-4 mb-5">
+            <div class="col-12 col-md-3">
+                <div class="glass-card p-4 text-center">
+                    <span class="text-muted text-xs uppercase tracking-wider block mb-1">Authenticated Volume</span>
+                    <span class="font-headline text-warning block mb-2" style="font-size: 32px;">$1.24M</span>
+                    <span class="text-success text-xs">▲ 14.2% this month</span>
+                </div>
+            </div>
+            <div class="col-12 col-md-3">
+                <div class="glass-card p-4 text-center">
+                    <span class="text-muted text-xs uppercase tracking-wider block mb-1">Cataloged Relics</span>
+                    <span class="font-headline text-white block mb-2" style="font-size: 32px;">4,821</span>
+                    <span class="text-muted text-xs">Physical & Digital</span>
+                </div>
+            </div>
+            <div class="col-12 col-md-3">
+                <div class="glass-card p-4 text-center">
+                    <span class="text-muted text-xs uppercase tracking-wider block mb-1">Verified Preservationists</span>
+                    <span class="font-headline text-white block mb-2" style="font-size: 32px;">12,940</span>
+                    <span class="text-success text-xs">▲ 8.1% new users</span>
+                </div>
+            </div>
+            <div class="col-12 col-md-3">
+                <div class="glass-card p-4 text-center">
+                    <span class="text-muted text-xs uppercase tracking-wider block mb-1">Disputes Pending</span>
+                    <span class="font-headline text-danger block mb-2" style="font-size: 32px;">3</span>
+                    <span class="text-danger text-xs">Requires immediate attention</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Logs Table -->
+        <div class="glass-card p-4">
+            <h3 class="font-headline text-white mb-4" style="font-weight: 500;">RECENT VAULT LEDGER</h3>
+            <div class="table-responsive">
+                <table class="table table-dark align-middle mb-0" style="--bs-table-bg: transparent;">
+                    <thead>
+                        <tr class="text-muted text-xs uppercase" style="border-bottom: 2px solid rgba(255,255,255,0.08);">
+                            <th>Timestamp</th>
+                            <th>Operation</th>
+                            <th>Principal</th>
+                            <th>Artifact Scope</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td class="text-muted">2026-05-30 17:42</td>
+                            <td class="fw-bold">CATALOG_UPDATE</td>
+                            <td>Admin @@Preserver01</td>
+                            <td>1970 Brazil 'Signature' Edition</td>
+                            <td><span class="badge bg-success text-dark rounded-0 uppercase fw-bold">Success</span></td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td class="text-muted">2026-05-30 16:10</td>
+                            <td class="fw-bold">USER_SUSPENSION</td>
+                            <td>System</td>
+                            <td>User @@FakeCollector99</td>
+                            <td><span class="badge bg-success text-dark rounded-0 uppercase fw-bold">Success</span></td>
+                        </tr>
+                        <tr>
+                            <td class="text-muted">2026-05-30 15:04</td>
+                            <td class="fw-bold">P2P_Bidding_DISPUTE</td>
+                            <td>Moderator @@DecideRight</td>
+                            <td>Maradona '86 Aztec Digital Relic</td>
+                            <td><span class="badge bg-warning text-dark rounded-0 uppercase fw-bold">Pending Review</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>

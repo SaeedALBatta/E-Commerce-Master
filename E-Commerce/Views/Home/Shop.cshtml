@@ -1,0 +1,138 @@
+@{
+    ViewData["Title"] = "Shop Collection";
+    Layout = "_LegacyElevenLayout";
+}
+
+<section class="py-5" style="margin-top: 40px;">
+    <div class="container-xl px-4">
+        <!-- Header -->
+        <div class="mb-5 text-center text-md-start">
+            <span class="section-eyebrow">Museum & Gallery</span>
+            <h1 class="section-title text-white">THE SHOP</h1>
+            <p class="text-muted max-w-xl">
+                Browse official reproductions, exhibition-grade relics, and legendary football artifacts.
+            </p>
+        </div>
+
+        <!-- Filter & Search Bar -->
+        <div class="glass-card p-4 mb-5">
+            <div class="row g-3 align-items-center justify-content-between">
+                <div class="col-12 col-md-6 d-flex flex-wrap gap-2">
+                    <button class="btn btn-outline-warning text-white active gold-glow rounded-0 px-4">All Relics</button>
+                    <button class="btn btn-outline-warning text-white rounded-0 px-4">Jerseys</button>
+                    <button class="btn btn-outline-warning text-white rounded-0 px-4">Match Balls</button>
+                    <button class="btn btn-outline-warning text-white rounded-0 px-4">Art Prints</button>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="search-box w-100 d-flex align-items-center bg-white/5 border border-white/10 rounded-pill px-3 py-2">
+                        <span class="material-symbols-outlined text-muted me-2" style="font-size:18px;">search</span>
+                        <input type="text" class="bg-transparent border-0 text-white w-100" placeholder="Filter artifact name..." style="outline: none;" />
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Shop Grid -->
+        <div class="row g-4">
+            <!-- Product 1 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="product-card glass-card">
+                    <div class="product-badge-wrap">
+                        <span class="legendary-badge">LEGENDARY</span>
+                    </div>
+                    <div class="product-img-wrap spotlight-bg">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCesjMZlTwu8Y4Com3P8LAU-3QiASmJC6OX09Kya1kzORJuenLo9kY3G6NaReqK_G3r6dj7xlBKEeuk5Ijy4g3E-HCX_nmqxtg4bSW7idKgUAzRoht8gOg22yzTesiHg6-AOD_pTr_-TfCdJpM5btGhDyN3nAzaUiaElPgu6lotjwPyCxJEDh0CqpCUJr02ZO_63FWx0Ftib2nfQwzPnOMEiVPG-UutmWVmbYeewJEYxdN1m5W3q5fPzZ12mLGYEe9NzTXzHoYf9BI" alt="1970 Brazil Jersey" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">1970 Brazil 'Signature' Edition</h3>
+                        <p class="product-desc">Official Reproduction • Size L</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">$499.00</span>
+                            <button class="add-to-cart-btn"><span class="material-symbols-outlined" style="font-size:20px;">add</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="product-card glass-card">
+                    <div class="product-badge-wrap">
+                        <span class="rare-badge">Rare</span>
+                    </div>
+                    <div class="product-img-wrap spotlight-bg">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-AyYsCQAe6ioAniuzKWZh27M5CHM-qjBDjU9qv_HWqsmgCzpBo5BmahOL_5BerP0SndUWja93tubLPFoFRa-42y5Sf9VLre_JuSj8JJl1k62Y1q28ACZfMqRskuXZyCQhGgyDze4IvEyNFULCZw_rsxu_YAwve-T8q0K7f1F0ApKIgumgbciP9BioGUpUkQUI24LJQa8Zf7QjfECBVdFKQWddxCTWovz_w6SvfpBxYX9DWr_FlVsQSTCDUJTezVBLyJy-3GzrA8E" alt="1930 T-Model Ball" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">1930 T-Model Official Replica</h3>
+                        <p class="product-desc">Hand-Stitched Leather • Exhibition Grade</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">$180.00</span>
+                            <button class="add-to-cart-btn"><span class="material-symbols-outlined" style="font-size:20px;">add</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="product-card glass-card">
+                    <div class="product-badge-wrap">
+                        <span class="legendary-badge">LEGENDARY</span>
+                    </div>
+                    <div class="product-img-wrap spotlight-bg">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCilwA5lOUWwLburPI079myDq5l0JmDf0d3pP0PCxPSVLgOyoH5NTr91VMM0TqGHVkr5vUvTtMvUaVpSuSZSeerjqluIWhW1Mfl0jT1cW7Jh0R5c0jrhs_OCxUdJ5ybaEhfmUxt4zF8RY7TQ_THr9T5w9Vu0PIBQGVtcXE0_IXGFSyv6uGutO9rTyd6_q-3sCohawBy6C-MMDp7R_2DW5Q9A_-E0OcdWuvsrJ8ekdiOGKAfCIeFiKSztsTZTUJXnjT9QIOa0HbKMEw" alt="1986 Argentina Azul Jersey" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">1986 Argentina 'Azul' Heritage</h3>
+                        <p class="product-desc">Commemorative Issue • Authenticated</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">$620.00</span>
+                            <button class="add-to-cart-btn"><span class="material-symbols-outlined" style="font-size:20px;">add</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="product-card glass-card">
+                    <div class="product-badge-wrap">
+                        <span class="common-badge">Common</span>
+                    </div>
+                    <div class="product-img-wrap spotlight-bg">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7OoKj1Fir7QcZBSGGfJ4aUHjRBXWISgXQy4TwAo3wvG7JqMK0RKMcaRQEHhfTwkFa9ME_YarDhyqNw-8dkk20PDmXQ8xsHV_JOXo_5XkPNBpAdtQDtk1DccYtgmd7BOfwN7UJHADzERSHvhCIAC746uPPCFonuzAPKKEiE3Q5GbMp59HogRIHRtLQYODMzCzB6GMdFb9BdqltC7dbErPrN_lm0mRPn--7e1ovu_-eTZ1Lz0mo37L0_3MOHnbtAvU98FT-FRw6sAw" alt="Jules Rimet poster" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Legacy Poster Series Vol. I</h3>
+                        <p class="product-desc">Limited Edition Silk Print</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">$45.00</span>
+                            <button class="add-to-cart-btn"><span class="material-symbols-outlined" style="font-size:20px;">add</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-12 col-sm-6 col-lg-3">
+                <div class="product-card glass-card">
+                    <div class="product-badge-wrap">
+                        <span class="rare-badge">Rare</span>
+                    </div>
+                    <div class="product-img-wrap spotlight-bg">
+                        <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAyDYvhMzFCjznb4ERIO9eh3Ws7KDOx2u8LFTHPoje9RZz_bny_GBvlT7VvvqV8TIIG2ltfaUYf4PVENuQFr2OnarCzVa6Gru1375fUgktTMzMZ6E1HirdBE5LMyGknl5idnxqjrlPsMxvASNvpzCH0FhWJSXKvY8_yb_re1tSBXiXPqvRtMzMcm9jZ6jJrGKjZIDvxTPQHyyLlIHaN8GKjmxbxYAfug7heN9ZQ9UgwP__n3-oj3dGw_KtUCNLrgzXbilKQiRljB8" alt="Stade de France relic" style="object-fit: cover;" />
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">1998 Final VIP Ticket Artifact</h3>
+                        <p class="product-desc">Sealed Presentation • Unique ID</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">$290.00</span>
+                            <button class="add-to-cart-btn"><span class="material-symbols-outlined" style="font-size:20px;">add</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

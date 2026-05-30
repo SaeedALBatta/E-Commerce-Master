@@ -1,0 +1,96 @@
+@{
+    ViewData["Title"] = "User Directory Controls";
+    Layout = "_LegacyElevenLayout";
+}
+
+<section class="py-5" style="margin-top: 40px;">
+    <div class="container-xl px-4">
+        <!-- Admin Header -->
+        <div class="mb-5 text-center text-md-start">
+            <span class="section-eyebrow">Authority Portal</span>
+            <h1 class="section-title text-white">USER DIRECTORY CONTROLS</h1>
+            <p class="text-muted">Perform user role assignments, view KYC authentication status, and perform moderation lockouts.</p>
+        </div>
+
+        <!-- Admin Sub-Navigation -->
+        <div class="glass-card p-3 mb-5">
+            <div class="d-flex flex-wrap gap-2">
+                <a asp-controller="Admin" asp-action="Dashboard" class="btn btn-outline-warning text-white rounded-0 px-4">Vault Overview</a>
+                <a asp-controller="Admin" asp-action="UserManagement" class="btn btn-warning text-black fw-bold rounded-0 px-4 active gold-glow">User Directory</a>
+                <a asp-controller="Admin" asp-action="MarketplaceModeration" class="btn btn-outline-warning text-white rounded-0 px-4">Moderation Queue</a>
+                <a asp-controller="Admin" asp-action="ArtifactManagement" class="btn btn-outline-warning text-white rounded-0 px-4">Catalog Builder</a>
+            </div>
+        </div>
+
+        <!-- User controls grid -->
+        <div class="glass-card p-4">
+            <div class="d-flex justify-content-between mb-4 flex-wrap gap-3">
+                <h3 class="font-headline text-white mb-0" style="font-weight: 500;">PLATFORM COLLECTORS</h3>
+                <div class="search-box bg-black border border-white/10 rounded-pill px-3 py-1">
+                    <span class="material-symbols-outlined text-muted me-2" style="font-size: 16px;">search</span>
+                    <input type="text" class="bg-transparent border-0 text-white" placeholder="Search aliases..." style="outline: none; font-size:14px;" />
+                </div>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table table-dark table-hover align-middle mb-0" style="--bs-table-bg: transparent;">
+                    <thead>
+                        <tr class="text-muted text-xs uppercase" style="border-bottom: 2px solid rgba(255,255,255,0.08);">
+                            <th>Name / Alias</th>
+                            <th>Email Address</th>
+                            <th>Role / Access Level</th>
+                            <th>Preservationist Status</th>
+                            <th class="text-end">Administrative Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- User 1 -->
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td>
+                                <div class="fw-bold text-white">Sir Stanley Matthews</div>
+                                <span class="text-muted text-xs">@@stanley_relics</span>
+                            </td>
+                            <td>stanley@legacyeleven.com</td>
+                            <td><span class="badge bg-warning text-dark rounded-0 uppercase font-headline">ADMINISTRATOR</span></td>
+                            <td><span class="text-success text-xs">● Active Vault</span></td>
+                            <td class="text-end">
+                                <button class="btn btn-outline-warning btn-sm rounded-0 text-white me-2">EDIT ROLE</button>
+                                <button class="btn btn-outline-danger btn-sm rounded-0">SUSPEND</button>
+                            </td>
+                        </tr>
+
+                        <!-- User 2 -->
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td>
+                                <div class="fw-bold text-white">Pelé Preservation Group</div>
+                                <span class="text-muted text-xs">@@pele_preservation</span>
+                            </td>
+                            <td>curator@pelepreservation.org</td>
+                            <td><span class="badge bg-secondary text-white rounded-0 uppercase font-headline">CURATOR</span></td>
+                            <td><span class="text-success text-xs">● Active Vault</span></td>
+                            <td class="text-end">
+                                <button class="btn btn-outline-warning btn-sm rounded-0 text-white me-2">EDIT ROLE</button>
+                                <button class="btn btn-outline-danger btn-sm rounded-0">SUSPEND</button>
+                            </td>
+                        </tr>
+
+                        <!-- User 3 -->
+                        <tr>
+                            <td>
+                                <div class="fw-bold text-white">FakeCollector99</div>
+                                <span class="text-muted text-xs">@@fake_collector99</span>
+                            </td>
+                            <td>fraud@fakemail.com</td>
+                            <td><span class="badge bg-dark text-muted rounded-0 uppercase font-headline">TRADER</span></td>
+                            <td><span class="text-danger text-xs">● LOCKOUT SUSPENDED</span></td>
+                            <td class="text-end">
+                                <button class="btn btn-outline-success btn-sm rounded-0 text-white me-2">REINSTATE</button>
+                                <button class="btn btn-danger btn-sm rounded-0 text-dark active">DELETE</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</section>

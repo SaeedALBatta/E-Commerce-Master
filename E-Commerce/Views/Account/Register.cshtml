@@ -1,0 +1,79 @@
+@{
+    ViewData["Title"] = "Collector Registration";
+    Layout = "_LegacyElevenLayout";
+}
+
+<section class="auth-section-fullscreen d-flex align-items-center justify-content-center">
+    <!-- Cinematic Stadium Background -->
+    <div class="auth-bg-image">
+        <img alt="Stadium Atmosphere" class="opacity-25" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7Bvcd9k3Q0MychHnnnL0NR2pc1b9D2VUjebVAM3o6QJd97iPaPYyorZZth2q4Gf7KIiZO1Z03Ar9G4IOAQfphIsB5yDa0rwWm-Oszo7sTNAuhNoWZ3ImNnYR5rLRM8wini9AWDR4-vYtBAl6SMWpX2kbU0x2WFdSOzlnaKh7d68GUili5_LyHYmIG1TQoHtehD2hMZHQphFFnZ9LB8Z8C5YVlsfUr7livV9z_Rbf19XbfwSWtValoTke91U8uY-bdQRYN0aJg2zY" />
+    </div>
+    <div class="auth-spotlight"></div>
+
+    <div class="glass-card p-5 w-100 max-w-520 auth-card">
+        <div class="auth-accent-line"></div>
+        <div class="text-center mb-4">
+            <span class="text-warning font-headline tracking-[0.2em] uppercase text-xs block mb-1">Establish Catalog</span>
+            <h2 class="auth-title">CREATE VAULT ACCOUNT</h2>
+            <p class="auth-subtitle">Join the elite rank of football preservationists and authenticators.</p>
+        </div>
+
+        <form asp-controller="Account" asp-action="Register" method="POST" id="register-form">
+            <input type="hidden" name="returnUrl" value="@ViewData["ReturnUrl"]" />
+            
+            <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+            <div class="mb-4">
+                <label for="register-name" class="form-label text-muted text-xs uppercase font-body fw-bold">COLLECTOR ALIAS / FULL NAME</label>
+                <div class="auth-input-icon-wrap">
+                    <span class="material-symbols-outlined">person</span>
+                    <input type="text" 
+                           id="register-name" 
+                           name="name"
+                           class="form-control auth-input auth-input-with-icon rounded-0 font-body" 
+                           placeholder="Sir Stanley Matthews" 
+                           required />
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <label for="register-email" class="form-label text-muted text-xs uppercase font-body fw-bold">VAULT EMAIL ADDRESS</label>
+                <div class="auth-input-icon-wrap">
+                    <span class="material-symbols-outlined">mail</span>
+                    <input type="email" 
+                           id="register-email" 
+                           name="email"
+                           class="form-control auth-input auth-input-with-icon rounded-0 font-body" 
+                           placeholder="preservationist@legacyeleven.com" 
+                           required />
+                </div>
+            </div>
+
+            <div class="mb-4">
+                <label for="register-password" class="form-label text-muted text-xs uppercase font-body fw-bold">VAULT ACCESS KEY (PASSWORD)</label>
+                <div class="auth-input-icon-wrap">
+                    <span class="material-symbols-outlined">lock</span>
+                    <input type="password" 
+                           id="register-password" 
+                           name="password"
+                           class="form-control auth-input auth-input-with-icon rounded-0 font-body" 
+                           placeholder="••••••••••••" 
+                           required />
+                </div>
+            </div>
+
+            <div class="form-check mb-4">
+                <input class="form-check-input" type="checkbox" id="terms-check" required>
+                <label class="form-check-label text-muted text-xs uppercase" for="terms-check">
+                    I ACCEPT THE SECURE TRADING COVENANT AND PRIVACY CHARTER
+                </label>
+            </div>
+
+            <button type="submit" class="btn btn-warning rounded-0 w-100 py-3 fw-bold text-black gold-glow uppercase mb-4">ESTABLISH MY VAULT</button>
+        </form>
+
+        <div class="text-center pt-3 border-top border-white/5 auth-footer-text">
+            <p class="mb-0">ALREADY HAVE A VAULT KEY? <a asp-controller="Account" asp-action="Login" asp-route-returnUrl="@ViewData["ReturnUrl"]">LOG IN HERE</a></p>
+        </div>
+    </div>
+</section>
